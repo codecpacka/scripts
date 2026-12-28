@@ -6,7 +6,7 @@ echo " <---------------- Apps ----------------------->  "
 #rm -rf *.ipa
 #echo "$app1 Succesfully installed "
 app_list='[
-    {"name": ".mic", "url": "https://media.githubusercontent.com/media/codecpacka/legacy_versions/refs/heads/main/Mic._1.3_CrackerXI.ipa","version":"1.3"}
+    {"name": ".mic", "url": "https://media.githubusercontent.com/media/codecpacka/legacy_versions/refs/heads/main/Mic._1.3_CrackerXI.ipa","version":"1.3"},
     {"name": "tiktok pro", "url": "https://media.githubusercontent.com/media/codecpacka/legacy_versions/refs/heads/main/TikTok%20Pro_26.9.0_1798443442.ipa","version":"26.9.0"}
     ]'
 

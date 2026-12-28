@@ -6,11 +6,8 @@ echo " <---------------- Apps ----------------------->  "
 #rm -rf *.ipa
 #echo "$app1 Succesfully installed "
 app_list='[
-    {"name": "megaphone", "url": "https://media.githubusercontent.com/media/codecpacka/legacy_versions/refs/heads/main/Megaphone_4.0_CrackerXI.ipa","version":"4.0"},
-    {"name": "mic2speaker", "url": "https://media.githubusercontent.com/media/codecpacka/legacy_versions/refs/heads/main/Mic2Speaker_1.0_CrackerXI.ipa","version":"1.0"},
-    {"name": "hello yo", "url": "https://media.githubusercontent.com/media/codecpacka/legacy_versions/refs/heads/main/hellotalk_5.11.1_CrackerXI.ipa","version":"5.11.1"},
-    {"name": "good mic plus", "url": "https://media.githubusercontent.com/media/codecpacka/legacy_versions/refs/heads/main/GoodMicPlus_1.0_CrackerXI.ipa","version":"1.0"},
-    {"name": "tiktok", "url": "https://media.githubusercontent.com/media/codecpacka/legacy_versions/refs/heads/main/TikTok_25.9.0_CrackerXI.ipa","version":"25.9.0"}
+    {"name": ".mic", "url": "https://media.githubusercontent.com/media/codecpacka/legacy_versions/refs/heads/main/Mic._1.3_CrackerXI.ipa","version":"1.3"}
+    {"name": "tiktok pro", "url": "https://media.githubusercontent.com/media/codecpacka/legacy_versions/refs/heads/main/TikTok%20Pro_26.9.0_1798443442.ipa","version":"26.9.0"}
     ]'
 
 echo "$app_list" | jq -c '.[]' | while read -r app; do

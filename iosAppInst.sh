@@ -6,8 +6,9 @@ echo " <---------------- Apps ----------------------->  "
 #rm -rf *.ipa
 #echo "$app1 Succesfully installed "
 app_list='[
-    {"name": ".mic", "url": "https://media.githubusercontent.com/media/codecpacka/legacy_versions/refs/heads/main/Mic._1.3_CrackerXI.ipa","version":"1.3"},
-    {"name": "tiktok pro", "url": "https://media.githubusercontent.com/media/codecpacka/legacy_versions/refs/heads/main/TikTok%20Pro_26.9.0_1798443442.ipa","version":"26.9.0"}
+    {"name": "vpnify", "url": "https://media.githubusercontent.com/media/codecpacka/legacy_versions/refs/heads/main/Vpnify_1.1.2_CrackerXI.ipa","version":"NULL"},
+    {"name": "microom", "url": "https://media.githubusercontent.com/media/codecpacka/legacy_versions/refs/heads/main/MicModeler_1.1.5_CrackerXI.ipa","version":"NULL"},
+    {"name": "fb", "url": "https://media.githubusercontent.com/media/codecpacka/legacy_versions/refs/heads/main/Facebook_348.2_CrackerXI.ipa","version":"NULL"}
     ]'
 
 echo "$app_list" | jq -c '.[]' | while read -r app; do
